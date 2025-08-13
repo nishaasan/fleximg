@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+      font-family: sans-serif;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .gallery img {
+    flex:0 0 calc(50% - 15px);
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  </style>
+</head>
+<body>
+
+  <h2>Flexbox Image Gallery</h2>
+
+  <div class="gallery">
+    <img src="https://picsum.photos/id/1015/400/300" alt="Nature 1" />
+    <img src="https://picsum.photos/id/1025/400/300" alt="Nature 2" />
+    <img src="https://picsum.photos/id/1035/400/300" alt="Nature 3" />
+    <img src="https://picsum.photos/id/1045/400/300" alt="Nature 4" />
+  </div>
+
+</body>
+</html>
